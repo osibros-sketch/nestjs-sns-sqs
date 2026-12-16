@@ -18,6 +18,19 @@
     "skipLibCheck": true,
     "strict": true,
     "strictPropertyInitialization": false,
-    "types": ["vitest/globals", "node"]
-  }
+    "types": ["vitest/globals", "node"],
+    "paths": {
+      "@osibros/nestjs-sns-sqs": ["./libs/nestjs-sns-sqs/src/index.ts"],
+      "@osibros/nestjs-sns-sqs/*": ["./libs/nestjs-sns-sqs/src/*"]
+    }
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/playground/tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    }
+  ]
 }
