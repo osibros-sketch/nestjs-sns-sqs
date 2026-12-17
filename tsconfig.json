@@ -20,8 +20,10 @@
     "strictPropertyInitialization": false,
     "types": ["vitest/globals", "node"],
     "paths": {
-      "@osibros/nestjs-sns-sqs": ["./libs/nestjs-sns-sqs/src/index.ts"],
-      "@osibros/nestjs-sns-sqs/*": ["./libs/nestjs-sns-sqs/src/*"]
+      "@osibros/nestjs-sns-sqs": ["./libs/nestjs-sns-sqs/src/index.ts"]
+
+      // Uncomment the code below to allow deep imports, which bypasses the library's public API boundary
+      /* "@osibros/nestjs-sns-sqs/*": ["./libs/nestjs-sns-sqs/src/*"] */
     }
   },
   "files": [],
