@@ -21,5 +21,8 @@
     "playground",
     "testing",
     "example"
-  ]
+  ],
+  "dependencies": {
+    "@osibros/nestjs-sns-sqs": "file:../../dist/packages/archives/osibros-nestjs-sns-sqs-0.1.0.tgz"
+  }
 }
