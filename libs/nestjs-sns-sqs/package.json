@@ -1,0 +1,19 @@
+{
+  "name": "@osibros/nestjs-sns-sqs",
+  "version": "0.1.0",
+  "description": "A NestJS integration library for AWS SNS and SQS.",
+  "author": "Osemekhian Omoifo",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nestjs",
+    "sns",
+    "sqs",
+    "aws",
+    "transport"
+  ]
+}

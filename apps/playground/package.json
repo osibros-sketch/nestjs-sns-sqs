@@ -1,0 +1,28 @@
+{
+  "name": "@osibros/playground",
+  "version": "0.1.0",
+  "description": "A NestJS application for experimenting with and testing @osibros/nestjs-sns-sqs library.",
+  "author": "Osemekhian Omoifo",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nestjs",
+    "sns",
+    "sqs",
+    "aws",
+    "transport",
+    "playground",
+    "testing",
+    "example"
+  ],
+  "dependencies": {
+    "@osibros/nestjs-sns-sqs": "file:../../dist/packages/archives/osibros-nestjs-sns-sqs-0.1.0.tgz"
+  }
+}
